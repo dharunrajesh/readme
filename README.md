@@ -1,50 +1,29 @@
-<h1 align="center">Hi 👋, I'm Dharun Rajesh M</h1>
+# Hi, I’m Dharun 👋
 
-<p align="center">
-  <b>Data Engineer</b> · I get data out of places it doesn't want to leave — then make it say something.
-</p>
+I like following data all the way through a project, from the first raw record to the question someone can answer with it. Here are a few places to start in my repos.
 
-<p align="center">
-  <a href="https://dharunrajesh.github.io">Portfolio</a> ·
-  <a href="mailto:dharunrajeshm@gmail.com">Email</a> ·
-  <a href="https://www.linkedin.com/in/dharun-rajesh-m-ba0810240">LinkedIn</a>
-</p>
+## Try it in the browser
 
----
+**[Floorline Ledger](https://dharunrajesh.github.io/floorline-ledger/#underwriting)** · Open the Cobalt Business Park scenario and change the vacancy assumption. Watch how the change flows into net operating income and cap rate, then check the sensitivity table.
 
-### About
+[Browse the repo](https://github.com/dharunrajesh/floorline-ledger) · [Read the calculation tests](https://github.com/dharunrajesh/floorline-ledger/blob/main/domain.test.js)
 
-Data Engineer at **Clootrack Software Labs**, building production web scraping pipelines in Python — writing the crawlers that collect data, the transforms that clean it, and the dashboards that turn it into something a team can act on.
+<details>
+<summary>How the public demo handles edits</summary>
 
-Open to roles across **data engineering, data analytics, data science and data annotation**. Anything that involves working with data.
+Each browser keeps a working copy. When someone saves a change, the app queues a submission to Supabase. If the delivery fails, the event can be retried. Supabase uses the submission ID to avoid duplicate rows.
 
-- 🔭 Currently building large-scale extraction pipelines with Scrapy, Selenium and Playwright
-- 🧹 Most of my time goes to the unglamorous part: cleaning, validation and deduplication
-- 📊 Certified Data Analyst — Power BI, Tableau, Advanced Excel
-- 📫 Reach me at **dharunrajeshm@gmail.com**
+[Browser storage and sync](https://github.com/dharunrajesh/floorline-ledger/blob/main/src/store.js) · [Submission SQL](https://github.com/dharunrajesh/floorline-ledger/blob/main/supabase/visitor-changes.sql)
 
----
+</details>
 
-### What I work with
+## Go straight to the files
 
-| | |
-|---|---|
-| **Languages** | Python · SQL · JavaScript · Bash |
-| **Scraping & automation** | Scrapy · Selenium · Playwright · BeautifulSoup · PyQuery · asyncio · proxy rotation |
-| **Data engineering** | ETL pipeline design · data cleaning & transformation · validation · JSON / CSV / XML parsing · REST APIs |
-| **Processing & analytics** | Pandas · NumPy · PySpark · Power BI · Tableau · DAX · Advanced Excel |
-| **Databases & cloud** | MySQL · query optimisation · Google Cloud Platform |
-| **AI / LLM** | Claude API · OpenAI API · prompt engineering · structured JSON output · LLM-assisted extraction |
-| **Tools** | Git · GitHub · Docker · Linux · VS Code · Jupyter · Postman |
+- **Python pipeline** · Follow the review data from collection through CSV export. [GetYourGuide crawler](https://github.com/dharunrajesh/getyourguide_review_crawler/blob/main/getyourguide_review_crawler.py)
+- **NLP notebook** · See how five classifiers performed on held-out Amazon reviews. [Sentiment notebook](https://github.com/dharunrajesh/sentiment-analysis/blob/main/AMAZONsentimentanalysis.ipynb)
+- **Power BI workbook** · Inspect the source CSV alongside the finished report. [EV data](https://github.com/dharunrajesh/vehicle-sales-dashboard-by-power-bi/blob/main/EV-Dashboard-Data.csv) · [Vehicle sales workbook](https://github.com/dharunrajesh/vehicle-sales-dashboard-by-power-bi/blob/main/Vehicle%20sales%20dashboard.pbix)
+- **Python notebook** · Explore activity data from a fitness watch. [Fitness activity analysis](https://github.com/dharunrajesh/fitness-watch-analysis-using-python/blob/main/fitness_watch.ipynb)
 
 ---
 
-### Certification
-
-**Certified Data Analyst** — Besant Technologies Pvt Ltd, Chennai (2024)
-
----
-
-<p align="center">
-  <i>Got data that's stuck somewhere? <a href="mailto:dharunrajeshm@gmail.com">Let's talk.</a></i>
-</p>
+[All repositories](https://github.com/dharunrajesh?tab=repositories) · [Personal site](https://dharunrajesh.github.io/) · [LinkedIn](https://www.linkedin.com/in/dharun-rajesh-m-ba0810240)
